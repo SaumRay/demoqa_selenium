@@ -1,9 +1,0 @@
-com\demoqa\utils\WaitUtils.class
-com\demoqa\pages\RadioButtonPage.class
-com\demoqa\pages\TextBoxPage.class
-com\demoqa\utils\DriverManager.class
-com\demoqa\pages\WebTablesPage.class
-com\demoqa\config\ConfigReader.class
-com\demoqa\pages\CheckBoxPage.class
-com\demoqa\pages\BasePage.class
-com\demoqa\utils\ScreenshotUtils.class

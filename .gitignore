@@ -1,0 +1,18 @@
+@"
+# Maven build output
+target/
+
+# Test output & screenshots
+test-output/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compiled classes
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
