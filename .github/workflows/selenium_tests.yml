@@ -2,12 +2,12 @@ name: Selenium DemoQA Tests
 
 on:
   push:
-    branches: [ main, develop ]
+    branches: [ main, master, develop ]
   pull_request:
-    branches: [ main ]
+    branches: [ main, master ]
   schedule:
-    - cron: '0 6 * * *'   # Runs daily at 6 AM UTC
-  workflow_dispatch:        # Allows manual trigger from GitHub UI
+    - cron: '0 6 * * *'
+  workflow_dispatch:
 
 jobs:
   selenium-tests:
@@ -70,6 +70,7 @@ jobs:
         uses: dorny/test-reporter@v1
         with:
           name: TestNG Results
-          path: target/surefire-reports/*.xml
+          # Use junitreports subfolder — no spaces in path
+          path: target/surefire-reports/junitreports/*.xml
           reporter: java-junit
           fail-on-error: false
