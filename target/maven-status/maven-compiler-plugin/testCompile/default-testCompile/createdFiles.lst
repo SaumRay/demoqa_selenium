@@ -1,0 +1,5 @@
+com\demoqa\tests\BaseTest.class
+com\demoqa\tests\WebTablesTest.class
+com\demoqa\tests\RadioButtonTest.class
+com\demoqa\tests\TextBoxTest.class
+com\demoqa\tests\CheckBoxTest.class
